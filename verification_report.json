@@ -1,0 +1,19 @@
+{
+  "lecture_counts": {
+    "1": 40,
+    "2": 40,
+    "3": 40,
+    "4": 40,
+    "5": 40,
+    "6": 40,
+    "7": 40
+  },
+  "total_bank": 280,
+  "all_have_4_or_2_options": true,
+  "answers_in_range": true,
+  "embedded_bank_present": true,
+  "no_external_questions_js": true,
+  "lecture_attempt_size": 30,
+  "simulation_size": 40,
+  "simulation_fairness": "5 questions from every lecture + 5 bonus questions from 5 distinct randomly selected lectures"
+}

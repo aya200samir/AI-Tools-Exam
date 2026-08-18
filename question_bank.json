@@ -1,0 +1,4126 @@
+{
+  "1": [
+    {
+      "q": "Which statement best defines Computer Vision?",
+      "options": [
+        "A field that only stores image files",
+        "A field of AI and Computer Science that trains computers to interpret and understand the visual world",
+        "A technique used only to resize images",
+        "A branch of databases for image storage"
+      ],
+      "answer": 1,
+      "explanation": "Computer Vision aims at extracting, analyzing, and understanding useful information from digital images/videos.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q01",
+      "lecture": 1
+    },
+    {
+      "q": "True or False: In Image Processing, the input and output are typically images.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Image Processing commonly follows Image → Image, while Pattern Recognition commonly maps Image → abstract description/class.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L1Q02",
+      "lecture": 1
+    },
+    {
+      "q": "Which mapping best represents Pattern Recognition?",
+      "options": [
+        "Description → Image",
+        "Image → Image",
+        "Image → Abstract Description",
+        "Audio → Image"
+      ],
+      "answer": 2,
+      "explanation": "Pattern Recognition processes an image and transforms it into an abstract description or class.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q03",
+      "lecture": 1
+    },
+    {
+      "q": "What does Image Acquisition mean?",
+      "options": [
+        "Deleting noise from an image",
+        "Capturing visual information from the real world and converting it into digital form",
+        "Only saving an image to disk",
+        "Only converting RGB to HSV"
+      ],
+      "answer": 1,
+      "explanation": "Image Acquisition begins with real-world visual information and converts it into a digital format computers can process.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q04",
+      "lecture": 1
+    },
+    {
+      "q": "True or False: An analog signal is represented only by separate fixed numerical levels.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Analog signals vary continuously. Digital representations use discrete numerical values.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L1Q05",
+      "lecture": 1
+    },
+    {
+      "q": "Which sequence is the most logical path from a real-world scene to a digital image?",
+      "options": [
+        "Digital Image → Light → Sensor → Analog Signal",
+        "Light → Sensor → Electrical/Analog Signal → Analog-to-Digital Conversion → Digital Image",
+        "Histogram → Sensor → Pixel → Light",
+        "Pixel → Quantization → Camera → Real World"
+      ],
+      "answer": 1,
+      "explanation": "The sensor captures light, produces an electrical signal, and analog-to-digital conversion creates digital pixel values.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q06",
+      "lecture": 1
+    },
+    {
+      "q": "Sampling primarily answers which question?",
+      "options": [
+        "How many intensity levels can each pixel take?",
+        "How many spatial samples/pixels are used to represent the image?",
+        "How bright is the whole image?",
+        "Which color model is being used?"
+      ],
+      "answer": 1,
+      "explanation": "Sampling concerns the spatial discretization of the scene: how many spatial samples/pixels represent it.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q07",
+      "lecture": 1
+    },
+    {
+      "q": "Quantization primarily determines:",
+      "options": [
+        "The number of spatial samples",
+        "The number of allowed intensity/gray-level values",
+        "The camera frame rate only",
+        "The image width only"
+      ],
+      "answer": 1,
+      "explanation": "Quantization maps continuous intensity values into a finite set of discrete levels.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q08",
+      "lecture": 1
+    },
+    {
+      "q": "True or False: Increasing sampling density mainly improves spatial resolution.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Spatial resolution is driven principally by sampling; more spatial samples can preserve finer spatial detail.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L1Q09",
+      "lecture": 1
+    },
+    {
+      "q": "An 8-bit grayscale image can represent how many intensity levels?",
+      "options": [
+        "8",
+        "16",
+        "128",
+        "256"
+      ],
+      "answer": 3,
+      "explanation": "2^8 = 256 possible gray levels, commonly represented as values 0–255.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q10",
+      "lecture": 1
+    },
+    {
+      "q": "Which best describes Spatial Resolution?",
+      "options": [
+        "The number of colors in an image",
+        "The smallest discernible spatial detail in an image",
+        "The number of histogram bars",
+        "The size of the image file in MB"
+      ],
+      "answer": 1,
+      "explanation": "Spatial Resolution is about how finely spatial detail can be distinguished.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q11",
+      "lecture": 1
+    },
+    {
+      "q": "Gray-Level Resolution is most directly related to:",
+      "options": [
+        "Sampling",
+        "Quantization",
+        "Cropping",
+        "Object labeling"
+      ],
+      "answer": 1,
+      "explanation": "Gray-level resolution depends on how finely intensity is quantized into discrete levels.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q12",
+      "lecture": 1
+    },
+    {
+      "q": "True or False: A histogram tells us the exact spatial location of each pixel intensity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "A histogram shows the frequency/distribution of intensity values, not where those pixels are located.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L1Q13",
+      "lecture": 1
+    },
+    {
+      "q": "What does an image histogram represent?",
+      "options": [
+        "The spatial coordinates of all objects",
+        "The intensity distribution of pixels in the image",
+        "Only the RGB channel order",
+        "The camera sensor type"
+      ],
+      "answer": 1,
+      "explanation": "The histogram counts how many pixels occur at each intensity/gray level.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q14",
+      "lecture": 1
+    },
+    {
+      "q": "Which technique is designed to improve contrast by redistributing intensity values more evenly over the available range?",
+      "options": [
+        "Histogram Equalization",
+        "Image Rotation",
+        "Cropping",
+        "Sampling"
+      ],
+      "answer": 0,
+      "explanation": "Histogram Equalization redistributes intensity values to improve contrast.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q15",
+      "lecture": 1
+    },
+    {
+      "q": "Contrast Stretching mainly tries to:",
+      "options": [
+        "Reduce image width",
+        "Stretch the intensity range to cover a wider available range",
+        "Convert a digital image back to analog",
+        "Detect only corners"
+      ],
+      "answer": 1,
+      "explanation": "Contrast Stretching expands a narrow intensity range to use a broader part of the available range.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q16",
+      "lecture": 1
+    },
+    {
+      "q": "Which of the following is an example of a Type 1 image processing operation?",
+      "options": [
+        "An operation depending only on the current pixel",
+        "Filtering using neighboring pixels",
+        "Image rotation",
+        "Image file compression only"
+      ],
+      "answer": 1,
+      "explanation": "Type 1 operations depend on the current pixel and neighboring pixels; filtering and edge detection are examples.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q17",
+      "lecture": 1
+    },
+    {
+      "q": "Which is a Type 2 operation?",
+      "options": [
+        "Rotation",
+        "Histogram counting",
+        "Single-pixel intensity mapping",
+        "Threshold decision at the same pixel only"
+      ],
+      "answer": 0,
+      "explanation": "Type 2 operations are geometric transformations such as translation, rotation, scaling, and reflection.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q18",
+      "lecture": 1
+    },
+    {
+      "q": "What is Image Segmentation?",
+      "options": [
+        "Converting every image to grayscale",
+        "Subdividing an image into disjoint meaningful regions",
+        "Increasing image bit depth",
+        "Generating an image from text"
+      ],
+      "answer": 1,
+      "explanation": "Segmentation divides an image into meaningful regions such as foreground/background or object classes.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q19",
+      "lecture": 1
+    },
+    {
+      "q": "In simple thresholding, what does the threshold do?",
+      "options": [
+        "Defines a decision boundary between pixel groups, such as foreground and background",
+        "Changes the camera sensor",
+        "Increases the number of pixels automatically",
+        "Converts analog sound to digital"
+      ],
+      "answer": 0,
+      "explanation": "Thresholding compares pixel intensity with a chosen threshold to assign pixels to different regions/classes.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q20",
+      "lecture": 1
+    },
+    {
+      "q": "Which color model is especially useful for separating color type from brightness in many color-segmentation tasks?",
+      "options": [
+        "RGB",
+        "HSV",
+        "Binary only",
+        "Grayscale only"
+      ],
+      "answer": 1,
+      "explanation": "HSV separates Hue, Saturation, and Value, which often makes color-based masking easier.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q21",
+      "lecture": 1
+    },
+    {
+      "q": "In HSV, Hue mainly represents:",
+      "options": [
+        "The type of color",
+        "The image height",
+        "The number of pixels",
+        "The camera frame rate"
+      ],
+      "answer": 0,
+      "explanation": "Hue corresponds roughly to the type of color, while Saturation measures color purity and Value relates to brightness.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L1Q22",
+      "lecture": 1
+    },
+    {
+      "q": "Case Study: A medical AI model was trained on high-quality low-noise images from one sensor, but deployment images come from a noisier sensor and performance drops. What is the best explanation?",
+      "options": [
+        "The model is experiencing a data-distribution/domain shift between training and deployment inputs",
+        "Sampling is always irrelevant to AI",
+        "Histograms cannot exist in medical images",
+        "The model necessarily needs more output classes"
+      ],
+      "answer": 0,
+      "explanation": "A sensor change can alter image noise/quality and therefore the input distribution. Domain adaptation or suitable data augmentation may help.",
+      "type": "CASE",
+      "source": "Provided lecture quiz",
+      "id": "L1Q23",
+      "lecture": 1
+    },
+    {
+      "q": "Case Study: A pedestrian far from the camera occupies only a few pixels, and the detector misses the person. Which concept is most directly involved?",
+      "options": [
+        "Low spatial resolution",
+        "Too many gray levels",
+        "High saturation",
+        "Computer Graphics"
+      ],
+      "answer": 0,
+      "explanation": "If the scene is undersampled spatially, small/distant objects may lack enough pixel detail for reliable detection.",
+      "type": "CASE",
+      "source": "Provided lecture quiz",
+      "id": "L1Q24",
+      "lecture": 1
+    },
+    {
+      "q": "Lab Connection: What does an image shape of (512, 512, 3) most likely mean?",
+      "options": [
+        "512 colors, 512 classes, and 3 labels",
+        "Height 512, width 512, and 3 color channels",
+        "512-bit image with 3 pixels",
+        "Three separate images of 512 bytes"
+      ],
+      "answer": 1,
+      "explanation": "For a color image, the common shape is (height, width, 3), where 3 corresponds to color channels.",
+      "type": "LAB",
+      "source": "Provided lecture quiz",
+      "id": "L1Q25",
+      "lecture": 1
+    },
+    {
+      "q": "Lab Connection: Which operation is most directly associated with improving grayscale image contrast?",
+      "options": [
+        "Histogram Equalization",
+        "Image Cropping",
+        "File Renaming",
+        "Sampling Reduction"
+      ],
+      "answer": 0,
+      "explanation": "Histogram Equalization is explicitly used in the lab to improve grayscale image contrast.",
+      "type": "LAB",
+      "source": "Provided lecture quiz",
+      "id": "L1Q26",
+      "lecture": 1
+    },
+    {
+      "q": "Which OpenCV operation converts an RGB/BGR image to grayscale?",
+      "options": [
+        "cv2.cvtColor with a grayscale conversion code",
+        "cv2.resize",
+        "cv2.imwrite",
+        "cv2.threshold only"
+      ],
+      "answer": 0,
+      "explanation": "Lab 1 practices color-to-grayscale conversion.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L1Q27",
+      "lecture": 1
+    },
+    {
+      "q": "In a color image array shaped (H, W, 3), the final dimension represents:",
+      "options": [
+        "Three color channels",
+        "Three images",
+        "Three classes",
+        "Three histograms"
+      ],
+      "answer": 0,
+      "explanation": "A color image commonly has three channels.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L1Q28",
+      "lecture": 1
+    },
+    {
+      "q": "Which Lab 1 operation changes the spatial dimensions of an image?",
+      "options": [
+        "Resize",
+        "Histogram equalization",
+        "Brightness adjustment only",
+        "HSV masking"
+      ],
+      "answer": 0,
+      "explanation": "Resizing changes image height/width.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L1Q29",
+      "lecture": 1
+    },
+    {
+      "q": "Why is HSV often convenient for color detection?",
+      "options": [
+        "Hue separates color identity from brightness more directly",
+        "It has no channels",
+        "It removes all noise",
+        "It is always grayscale"
+      ],
+      "answer": 0,
+      "explanation": "HSV separates hue, saturation and value.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L1Q30",
+      "lecture": 1
+    },
+    {
+      "q": "A mask that keeps only pixels inside a chosen HSV range is mainly used for:",
+      "options": [
+        "Color-based segmentation/detection",
+        "File compression",
+        "Tokenization",
+        "Text classification"
+      ],
+      "answer": 0,
+      "explanation": "HSV masks isolate selected colors.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q31",
+      "lecture": 1
+    },
+    {
+      "q": "If most histogram values are concentrated in a narrow dark range, the image is likely:",
+      "options": [
+        "Low-contrast/dark",
+        "Always overexposed",
+        "A binary image",
+        "A text document"
+      ],
+      "answer": 0,
+      "explanation": "A narrow dark intensity distribution indicates limited contrast and low brightness.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q32",
+      "lecture": 1
+    },
+    {
+      "q": "What is the key difference between sampling and quantization?",
+      "options": [
+        "Sampling discretizes space; quantization discretizes intensity",
+        "They are identical",
+        "Sampling changes labels; quantization changes classes",
+        "Sampling is only for text"
+      ],
+      "answer": 0,
+      "explanation": "Sampling concerns spatial positions; quantization concerns allowed intensity levels.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q33",
+      "lecture": 1
+    },
+    {
+      "q": "Case: You need to isolate red traffic signs before classification. Best first practical tool?",
+      "options": [
+        "HSV color mask",
+        "Softmax",
+        "Token embedding",
+        "RAG"
+      ],
+      "answer": 0,
+      "explanation": "HSV thresholding is a direct color-isolation method.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q34",
+      "lecture": 1
+    },
+    {
+      "q": "True or False: Cropping keeps only a selected spatial region of an image.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Cropping selects a subregion.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q35",
+      "lecture": 1
+    },
+    {
+      "q": "Which operation saves a processed image to disk in OpenCV?",
+      "options": [
+        "cv2.imwrite",
+        "cv2.imshow",
+        "cv2.cvtColor",
+        "cv2.calcHist"
+      ],
+      "answer": 0,
+      "explanation": "cv2.imwrite writes an image file.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q36",
+      "lecture": 1
+    },
+    {
+      "q": "Case: Two images have the same dimensions but one uses 4-bit and the other 8-bit grayscale. Which has finer gray-level resolution?",
+      "options": [
+        "The 8-bit image",
+        "The 4-bit image",
+        "They are identical",
+        "Cannot be compared"
+      ],
+      "answer": 0,
+      "explanation": "8-bit provides 256 levels versus 16.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q37",
+      "lecture": 1
+    },
+    {
+      "q": "True or False: Computer Graphics commonly generates images from non-pictorial descriptions/data.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "This is the distinction given in the lecture.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q38",
+      "lecture": 1
+    },
+    {
+      "q": "Which task most directly maps Image → Image?",
+      "options": [
+        "Image Processing",
+        "Pattern Recognition",
+        "Language Modeling",
+        "Information Retrieval"
+      ],
+      "answer": 0,
+      "explanation": "Image processing commonly transforms an input image into an output image.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q39",
+      "lecture": 1
+    },
+    {
+      "q": "Case: A threshold is too high and most foreground pixels disappear. What should be reconsidered?",
+      "options": [
+        "The threshold value",
+        "The tokenizer",
+        "The context window",
+        "The batch label"
+      ],
+      "answer": 0,
+      "explanation": "Threshold selection controls foreground/background assignment.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L1Q40",
+      "lecture": 1
+    }
+  ],
+  "2": [
+    {
+      "q": "Which statement best defines Spatial Domain Processing ?",
+      "options": [
+        "Modifying the Fourier transform of the image",
+        "Direct manipulation of image pixels",
+        "Converting analog signals to digital values",
+        "Compressing an image into a feature vector only"
+      ],
+      "answer": 1,
+      "explanation": "Correct: Direct manipulation of image pixels.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q01",
+      "lecture": 2
+    },
+    {
+      "q": "In the lecture, Frequency Domain Processing is based mainly on:",
+      "options": [
+        "Pixel ranking",
+        "Histogram equalization only",
+        "Modifying the Fourier transform of the image",
+        "Changing RGB into HSV"
+      ],
+      "answer": 2,
+      "explanation": "Correct: Modifying the Fourier transform of the image.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q02",
+      "lecture": 2
+    },
+    {
+      "q": "Which sequence best describes Convolution ?",
+      "options": [
+        "Sort → Rank → Replace → Repeat",
+        "Slide → Multiply → Sum → Output",
+        "Sample → Quantize → Encode → Store",
+        "Detect → Classify → Retrieve → Generate"
+      ],
+      "answer": 1,
+      "explanation": "Correct: Slide the kernel, multiply corresponding values, sum them, and write the output value.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q03",
+      "lecture": 2
+    },
+    {
+      "q": "Which is NOT used in the lecture as another name for a spatial filter?",
+      "options": [
+        "Kernel",
+        "Mask",
+        "Template",
+        "Token"
+      ],
+      "answer": 3,
+      "explanation": "Correct: Token. Kernel, mask, template and window are used for spatial filters.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q04",
+      "lecture": 2
+    },
+    {
+      "q": "In a 3×3 Box Filter , the coefficients are usually:",
+      "options": [
+        "All equal",
+        "Largest only at borders",
+        "Random",
+        "Binary only"
+      ],
+      "answer": 0,
+      "explanation": "Correct: All equal. A 3×3 average filter commonly uses 1/9 for every coefficient.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q05",
+      "lecture": 2
+    },
+    {
+      "q": "What is the key weighting idea in a Gaussian Filter ?",
+      "options": [
+        "Border pixels always have the highest weights",
+        "All pixels have equal weights",
+        "Pixels closer to the center have higher weights",
+        "Only the center pixel is used"
+      ],
+      "answer": 2,
+      "explanation": "Correct: Pixels closer to the center receive more weight.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q06",
+      "lecture": 2
+    },
+    {
+      "q": "Increasing the smoothing mask size generally causes:",
+      "options": [
+        "Less blur and more detail",
+        "More smoothing and more loss of sharp detail",
+        "No change in the image",
+        "Automatic edge enhancement"
+      ],
+      "answer": 1,
+      "explanation": "Correct: Larger masks generally increase smoothing/blur and reduce sharp detail.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q07",
+      "lecture": 2
+    },
+    {
+      "q": "Which noise appears as random very bright and very dark pixels?",
+      "options": [
+        "Gaussian Noise",
+        "Speckle Noise",
+        "Salt-and-Pepper Noise",
+        "Quantization Noise"
+      ],
+      "answer": 2,
+      "explanation": "Correct: Salt-and-Pepper (Impulse) Noise.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q08",
+      "lecture": 2
+    },
+    {
+      "q": "Which noise is described in the lecture as multiplicative ?",
+      "options": [
+        "Speckle Noise",
+        "Salt-and-Pepper Noise",
+        "Gaussian Noise",
+        "Thermal Noise only"
+      ],
+      "answer": 0,
+      "explanation": "Correct: Speckle Noise.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q09",
+      "lecture": 2
+    },
+    {
+      "q": "Which filter is especially effective for Salt-and-Pepper Noise ?",
+      "options": [
+        "Median Filter",
+        "Box Filter only",
+        "Laplacian",
+        "Sobel"
+      ],
+      "answer": 0,
+      "explanation": "Correct: Median Filter, because it is robust to extreme outliers.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q10",
+      "lecture": 2
+    },
+    {
+      "q": "A Median Filter is best classified as:",
+      "options": [
+        "Frequency-domain linear filter",
+        "Nonlinear order-statistics filter",
+        "Color model",
+        "Quantization technique"
+      ],
+      "answer": 1,
+      "explanation": "Correct: Nonlinear order-statistics filter.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q11",
+      "lecture": 2
+    },
+    {
+      "q": "What problem is Padding mainly intended to address?",
+      "options": [
+        "Missing labels in training data",
+        "Border effects when the kernel reaches image edges",
+        "Class imbalance",
+        "Low learning rate"
+      ],
+      "answer": 1,
+      "explanation": "Correct: Padding helps the kernel operate near image borders and reduces border-related problems.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q12",
+      "lecture": 2
+    },
+    {
+      "q": "Which padding method adds zeros around the image border?",
+      "options": [
+        "Reflection Padding",
+        "Replica Padding",
+        "Zero Padding",
+        "Median Padding"
+      ],
+      "answer": 2,
+      "explanation": "Correct: Zero Padding.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q13",
+      "lecture": 2
+    },
+    {
+      "q": "Which statement best defines an Image Gradient ?",
+      "options": [
+        "A directional change in image intensity",
+        "The number of colors in an image",
+        "The total image size",
+        "A histogram bin"
+      ],
+      "answer": 0,
+      "explanation": "Correct: A directional change in image intensity.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q14",
+      "lecture": 2
+    },
+    {
+      "q": "An edge is best described as:",
+      "options": [
+        "A region with constant brightness",
+        "A sharp change or discontinuity in brightness",
+        "A color channel",
+        "A padding value"
+      ],
+      "answer": 1,
+      "explanation": "Correct: A sharp change/discontinuity in image brightness.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q15",
+      "lecture": 2
+    },
+    {
+      "q": "Which statement correctly compares Sobel and Laplacian in the lecture?",
+      "options": [
+        "Both require only one direction",
+        "Sobel uses X/Y directional responses, while Laplacian detects edges in all directions at once",
+        "Laplacian is a smoothing filter",
+        "Sobel is an order-statistics filter"
+      ],
+      "answer": 1,
+      "explanation": "Correct: Sobel uses directional X/Y responses; Laplacian is based on the second derivative and responds in all directions at once.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q16",
+      "lecture": 2
+    },
+    {
+      "q": "The Laplacian computes the:",
+      "options": [
+        "First derivative only",
+        "Second derivative",
+        "Histogram mean",
+        "Median rank"
+      ],
+      "answer": 1,
+      "explanation": "Correct: Second derivative.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q17",
+      "lecture": 2
+    },
+    {
+      "q": "Why is edge detection useful?",
+      "options": [
+        "Because most shape information is enclosed in edges",
+        "Because edges always remove noise",
+        "Because edges convert images to audio",
+        "Because edges always reduce image size"
+      ],
+      "answer": 0,
+      "explanation": "Correct: Edges carry much of the image's shape/boundary information.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q18",
+      "lecture": 2
+    },
+    {
+      "q": "Gaussian filtering gives equal weight to every pixel in the mask.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False. Equal weighting describes Box/Average filtering; Gaussian weights are higher near the center.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q19",
+      "lecture": 2
+    },
+    {
+      "q": "Increasing the mask size can remove more fine image detail.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True. Larger masks generally create stronger smoothing and blur.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q20",
+      "lecture": 2
+    },
+    {
+      "q": "Smoothing can sometimes make threshold-based segmentation harder.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True. Excessive smoothing may remove fine details needed by thresholding/segmentation.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q21",
+      "lecture": 2
+    },
+    {
+      "q": "Quantization can introduce small errors called quantization noise.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q22",
+      "lecture": 2
+    },
+    {
+      "q": "Median filtering is based mainly on multiplying every neighborhood value by a fixed coefficient and summing.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False. Median filtering is based on ordering/ranking neighborhood values.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q23",
+      "lecture": 2
+    },
+    {
+      "q": "Sharpening increases edge content, while blurring reduces edge content.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q24",
+      "lecture": 2
+    },
+    {
+      "q": "Laplacian is a second-order derivative operator.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q25",
+      "lecture": 2
+    },
+    {
+      "q": "There is one single smoothing filter that is optimal for all image-noise scenarios.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False. The lecture explicitly states that no single filter is optimal for all scenarios.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L2Q26",
+      "lecture": 2
+    },
+    {
+      "q": "Which filter is especially effective for salt-and-pepper noise?",
+      "options": [
+        "Median filter",
+        "Box filter only",
+        "Sobel filter",
+        "Harris detector"
+      ],
+      "answer": 0,
+      "explanation": "Median filtering is well suited to impulse noise.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L2Q27",
+      "lecture": 2
+    },
+    {
+      "q": "Gaussian smoothing differs from a box filter because it:",
+      "options": [
+        "Uses weighted neighbors with larger weight near the center",
+        "Uses no neighborhood",
+        "Detects corners only",
+        "Is a classifier"
+      ],
+      "answer": 0,
+      "explanation": "Gaussian kernels weight nearby pixels non-uniformly.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L2Q28",
+      "lecture": 2
+    },
+    {
+      "q": "Sobel is primarily used to estimate:",
+      "options": [
+        "Image intensity gradients",
+        "Token probabilities",
+        "Class priors",
+        "Language embeddings"
+      ],
+      "answer": 0,
+      "explanation": "Sobel approximates horizontal/vertical derivatives.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L2Q29",
+      "lecture": 2
+    },
+    {
+      "q": "Canny is best described as:",
+      "options": [
+        "A multi-stage edge detector",
+        "A color space",
+        "A pooling layer",
+        "A language model"
+      ],
+      "answer": 0,
+      "explanation": "Canny performs a sequence of operations for robust edge detection.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L2Q30",
+      "lecture": 2
+    },
+    {
+      "q": "Harris and Shi-Tomasi are associated with:",
+      "options": [
+        "Corner detection",
+        "Text generation",
+        "Histogram equalization",
+        "RAG"
+      ],
+      "answer": 0,
+      "explanation": "Both are classical corner detectors.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q31",
+      "lecture": 2
+    },
+    {
+      "q": "Why standardize features before SVM in many practical pipelines?",
+      "options": [
+        "To put feature scales on comparable ranges",
+        "To add image channels",
+        "To create labels",
+        "To increase bit depth"
+      ],
+      "answer": 0,
+      "explanation": "Feature scaling can improve SVM behavior.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q32",
+      "lecture": 2
+    },
+    {
+      "q": "Case: You want to preserve edges while smoothing noise. Which filter is designed for this tradeoff?",
+      "options": [
+        "Bilateral filter",
+        "Average filter only",
+        "Laplacian",
+        "Canny"
+      ],
+      "answer": 0,
+      "explanation": "Bilateral filtering smooths while considering intensity similarity.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q33",
+      "lecture": 2
+    },
+    {
+      "q": "True or False: Laplacian is based on second-order image derivatives.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The Laplacian is a second-derivative operator.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q34",
+      "lecture": 2
+    },
+    {
+      "q": "A larger blur kernel generally produces:",
+      "options": [
+        "Stronger smoothing",
+        "More classes",
+        "More tokens",
+        "Higher text temperature"
+      ],
+      "answer": 0,
+      "explanation": "Larger neighborhoods usually smooth more.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q35",
+      "lecture": 2
+    },
+    {
+      "q": "Case: Raw pixels give poor SVM performance, but edge/corner features improve it. What does this illustrate?",
+      "options": [
+        "Feature engineering can improve classical ML",
+        "CNNs cannot learn",
+        "Scaling is useless",
+        "Labels are unnecessary"
+      ],
+      "answer": 0,
+      "explanation": "The lab compares raw pixels with engineered visual features.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q36",
+      "lecture": 2
+    },
+    {
+      "q": "Which method detects strong intensity transitions by gradient magnitude and direction?",
+      "options": [
+        "Sobel",
+        "HSV",
+        "KMeans text clustering",
+        "Softmax"
+      ],
+      "answer": 0,
+      "explanation": "Sobel estimates gradients.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q37",
+      "lecture": 2
+    },
+    {
+      "q": "True or False: A smoothing filter is normally applied to amplify high-frequency noise.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Smoothing suppresses high-frequency variation/noise.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q38",
+      "lecture": 2
+    },
+    {
+      "q": "Which detector is commonly configured with two thresholds?",
+      "options": [
+        "Canny",
+        "Median",
+        "Gaussian",
+        "Histogram equalization"
+      ],
+      "answer": 0,
+      "explanation": "Canny uses lower and upper thresholds.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q39",
+      "lecture": 2
+    },
+    {
+      "q": "Case: A corner should show strong intensity change in more than one direction. Which concept matches?",
+      "options": [
+        "Corner detection",
+        "Uniform region detection",
+        "Tokenization",
+        "Pooling"
+      ],
+      "answer": 0,
+      "explanation": "Corners exhibit strong variation across directions.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L2Q40",
+      "lecture": 2
+    }
+  ],
+  "3": [
+    {
+      "q": "Which statement best defines Convolution in this lecture?",
+      "options": [
+        "Converting an analog signal into digital values",
+        "Sliding a kernel over an image, multiplying corresponding values, then summing",
+        "Selecting the most useful existing features",
+        "Comparing two feature vectors using a distance metric"
+      ],
+      "answer": 1,
+      "explanation": "Convolution هنا هي: Slide → Multiply → Sum. الـkernel تتحرك فوق الصورة وتنتج output value في كل position.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q01",
+      "lecture": 3
+    },
+    {
+      "q": "What is the main idea of Spatial-Domain Processing?",
+      "options": [
+        "Direct manipulation of image pixels",
+        "Processing only text embeddings",
+        "Changing the image file extension",
+        "Using only Fourier coefficients"
+      ],
+      "answer": 0,
+      "explanation": "Spatial domain يعني التعامل مباشرة مع الـpixels على image plane.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q02",
+      "lecture": 3
+    },
+    {
+      "q": "A 3×3 kernel is also commonly called all of the following EXCEPT:",
+      "options": [
+        "Mask",
+        "Window",
+        "Template",
+        "Token"
+      ],
+      "answer": 3,
+      "explanation": "Filter / Kernel / Mask / Template / Window أسماء مستخدمة لنفس الأداة تقريبًا في هذا السياق. Token مصطلح NLP.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q03",
+      "lecture": 3
+    },
+    {
+      "q": "Which filter gives equal weight to all pixels in the neighborhood?",
+      "options": [
+        "Gaussian Filter",
+        "Median Filter",
+        "Box/Average Filter",
+        "Laplacian"
+      ],
+      "answer": 2,
+      "explanation": "Box Filter يستخدم simple average؛ في 3×3 غالبًا كل weight = 1/9.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q04",
+      "lecture": 3
+    },
+    {
+      "q": "In a Gaussian Filter, pixels closer to the center generally have:",
+      "options": [
+        "Lower weights and weights increase toward borders",
+        "Higher weights and weights decrease toward borders",
+        "Exactly equal weights",
+        "No weights at all"
+      ],
+      "answer": 1,
+      "explanation": "Gaussian = weighted average. الـcenter أعلى weight، والوزن يقل كلما ابتعدنا.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q05",
+      "lecture": 3
+    },
+    {
+      "q": "Increasing the smoothing mask size from 3×3 to 7×7 generally causes:",
+      "options": [
+        "Less blur and more fine detail",
+        "More blur and possible loss of fine details",
+        "No effect on the image",
+        "Automatic feature matching"
+      ],
+      "answer": 1,
+      "explanation": "Larger mask → stronger smoothing → more loss of fine detail.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q06",
+      "lecture": 3
+    },
+    {
+      "q": "Random isolated very bright and very dark pixels are most characteristic of:",
+      "options": [
+        "Gaussian Noise",
+        "Salt-and-Pepper Noise",
+        "Speckle Noise",
+        "Quantization only"
+      ],
+      "answer": 1,
+      "explanation": "Salt-and-Pepper = bright 'salt' + dark 'pepper' impulse outliers.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q07",
+      "lecture": 3
+    },
+    {
+      "q": "Which filter is especially effective for Salt-and-Pepper Noise?",
+      "options": [
+        "Median Filter",
+        "Sobel-X",
+        "Laplacian",
+        "Feature Matching"
+      ],
+      "answer": 0,
+      "explanation": "Median is robust to extreme outliers, لذلك ممتازة مع Salt-and-Pepper.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q08",
+      "lecture": 3
+    },
+    {
+      "q": "What does Median Filtering do in a 3×3 neighborhood?",
+      "options": [
+        "Computes the mean of the 9 values",
+        "Sorts the values and assigns the middle value to the center pixel",
+        "Multiplies every value by 1/9",
+        "Finds the second derivative"
+      ],
+      "answer": 1,
+      "explanation": "Median Filter من Order Statistics Filters: ترتيب ثم اختيار middle value.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q09",
+      "lecture": 3
+    },
+    {
+      "q": "Why do we use Padding?",
+      "options": [
+        "To convert RGB to grayscale",
+        "To handle image borders when the kernel needs values outside the image",
+        "To perform classification",
+        "To reduce the number of classes"
+      ],
+      "answer": 1,
+      "explanation": "Padding تحل مشكلة الـborder أثناء تحريك kernel.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q10",
+      "lecture": 3
+    },
+    {
+      "q": "Which padding strategy adds zeros around the image border?",
+      "options": [
+        "Reflection Padding",
+        "Replica Padding",
+        "Zero Padding",
+        "Median Padding"
+      ],
+      "answer": 2,
+      "explanation": "Zero Padding تضيف 0 values حول الحدود.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q11",
+      "lecture": 3
+    },
+    {
+      "q": "An image gradient represents:",
+      "options": [
+        "A directional change in image intensity",
+        "The number of classes in a classifier",
+        "The number of feature vectors",
+        "A padding strategy"
+      ],
+      "answer": 0,
+      "explanation": "Gradient = directional rate of change in intensity.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q12",
+      "lecture": 3
+    },
+    {
+      "q": "Edge Detection mainly searches for:",
+      "options": [
+        "Areas where brightness changes sharply",
+        "Areas with exactly the same brightness",
+        "Only image corners",
+        "Only low-frequency text"
+      ],
+      "answer": 0,
+      "explanation": "Edges = sudden/sharp intensity changes.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q13",
+      "lecture": 3
+    },
+    {
+      "q": "Sobel and Prewitt are primarily associated with:",
+      "options": [
+        "First-order derivative / gradient-based edge detection",
+        "Second-order derivative only",
+        "Feature-space clustering",
+        "Noise generation"
+      ],
+      "answer": 0,
+      "explanation": "Sobel وPrewitt من first-order gradient operators.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q14",
+      "lecture": 3
+    },
+    {
+      "q": "The Laplacian operator computes:",
+      "options": [
+        "The image mean",
+        "The second derivative of the image",
+        "Only the X-direction first derivative",
+        "A feature descriptor distance"
+      ],
+      "answer": 1,
+      "explanation": "Laplacian = second-order derivative; يلتقط edge responses في اتجاهات متعددة.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q15",
+      "lecture": 3
+    },
+    {
+      "q": "In the lab, Sobel-X highlights mainly:",
+      "options": [
+        "Horizontal edges",
+        "Vertical edges",
+        "Only corners",
+        "Blobs"
+      ],
+      "answer": 1,
+      "explanation": "Sobel-X يقيس left-right change، وبالتالي يبرز vertical edges.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q16",
+      "lecture": 3
+    },
+    {
+      "q": "Which sequence best represents the Canny edge-detection pipeline practiced in the lab?",
+      "options": [
+        "Median → SVM → Padding → Matching",
+        "Gaussian Blur → Gradient → Non-Maximum Suppression → Double Thresholding → Hysteresis",
+        "RGB → HSV → Histogram → SVM",
+        "Laplacian → Quantization → Feature Selection"
+      ],
+      "answer": 1,
+      "explanation": "دي الخمس مراحل الأساسية للـCanny في اللاب.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q17",
+      "lecture": 3
+    },
+    {
+      "q": "A corner is best described as:",
+      "options": [
+        "A region where two edges meet",
+        "A random noise spike",
+        "A complete feature space",
+        "A padding coefficient"
+      ],
+      "answer": 0,
+      "explanation": "Corner تتكون عندما يلتقي Edge مع Edge.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q18",
+      "lecture": 3
+    },
+    {
+      "q": "Which definition best describes a Feature?",
+      "options": [
+        "A piece of information about image content such as an edge, corner, ridge, or object property",
+        "Only the raw pixel matrix",
+        "Only the final class label",
+        "A type of padding"
+      ],
+      "answer": 0,
+      "explanation": "Feature = meaningful property/information extracted from image content.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q19",
+      "lecture": 3
+    },
+    {
+      "q": "A Feature Vector is:",
+      "options": [
+        "A vector of numbers representing an object, region, or image",
+        "A kernel that always detects edges",
+        "A list of image filenames",
+        "A binary classifier"
+      ],
+      "answer": 0,
+      "explanation": "Feature Vector = numerical representation.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q20",
+      "lecture": 3
+    },
+    {
+      "q": "A Feature Descriptor is best described as:",
+      "options": [
+        "An algorithm that transforms image information into feature vectors",
+        "A test-set split",
+        "A padding method",
+        "A noise type"
+      ],
+      "answer": 0,
+      "explanation": "Descriptor يكوّن الـnumerical fingerprint.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q21",
+      "lecture": 3
+    },
+    {
+      "q": "A set of feature vectors forms a:",
+      "options": [
+        "Feature Space",
+        "Noise Model",
+        "Padding Map",
+        "Histogram Equalization"
+      ],
+      "answer": 0,
+      "explanation": "كل الـfeature vectors معًا تعيش داخل Feature Space.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q22",
+      "lecture": 3
+    },
+    {
+      "q": "Which statement correctly distinguishes Feature Selection from Feature Extraction?",
+      "options": [
+        "Selection chooses useful existing features; Extraction transforms raw input into a new representation",
+        "Selection creates new features; Extraction only deletes rows",
+        "They are exactly the same",
+        "Both mean padding"
+      ],
+      "answer": 0,
+      "explanation": "Selection = choose existing. Extraction = transform into new meaningful representation.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q23",
+      "lecture": 3
+    },
+    {
+      "q": "Using test images while deciding which features are most important causes:",
+      "options": [
+        "Data Augmentation",
+        "Data Leakage",
+        "Padding",
+        "Quantization"
+      ],
+      "answer": 1,
+      "explanation": "Feature selection لازم تعتمد على training data فقط؛ استخدام test information = Data Leakage.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q24",
+      "lecture": 3
+    },
+    {
+      "q": "Feature Matching refers to:",
+      "options": [
+        "Finding corresponding features in two similar images using a distance metric",
+        "Blurring two images equally",
+        "Converting analog signals to digital",
+        "Increasing kernel size"
+      ],
+      "answer": 0,
+      "explanation": "Matching يقارن descriptors/features بين صورتين لإيجاد correspondences.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q25",
+      "lecture": 3
+    },
+    {
+      "q": "Which of the following is an Interest-Point / Key-Point algorithm mentioned in the lecture?",
+      "options": [
+        "Harris Corner",
+        "Histogram Equalization",
+        "Zero Padding",
+        "Quantization"
+      ],
+      "answer": 0,
+      "explanation": "Harris من key/corner point algorithms.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q26",
+      "lecture": 3
+    },
+    {
+      "q": "SIFT stands for:",
+      "options": [
+        "Scale-Invariant Feature Transform",
+        "Spatial Image Filtering Tool",
+        "Simple Intensity Feature Test",
+        "Second-Image Fourier Transform"
+      ],
+      "answer": 0,
+      "explanation": "SIFT = Scale-Invariant Feature Transform.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q27",
+      "lecture": 3
+    },
+    {
+      "q": "In Classical Computer Vision, features such as SIFT/ORB are usually:",
+      "options": [
+        "Handcrafted / designed by humans",
+        "Learned end-to-end automatically by a CNN",
+        "Generated by padding",
+        "Always random"
+      ],
+      "answer": 0,
+      "explanation": "Lecture 3 تمثل classical handcrafted feature engineering.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q28",
+      "lecture": 3
+    },
+    {
+      "q": "What is the major CNN transition introduced after this lecture?",
+      "options": [
+        "From learned kernels to fixed kernels",
+        "From handcrafted features to learned hierarchical features",
+        "From feature vectors back to analog signals",
+        "From digital images to paper images"
+      ],
+      "answer": 1,
+      "explanation": "CNN تتعلم kernels/features من data بدل ما الإنسان يصممها يدويًا.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q29",
+      "lecture": 3
+    },
+    {
+      "q": "In the lab, SVC refers to:",
+      "options": [
+        "A Support Vector Machine classifier",
+        "A smoothing kernel",
+        "A padding function",
+        "A color-space converter"
+      ],
+      "answer": 0,
+      "explanation": "SVC هي SVM classifier من scikit-learn.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L3Q30",
+      "lecture": 3
+    },
+    {
+      "q": "A feature vector is best described as:",
+      "options": [
+        "A numerical representation of relevant object/image characteristics",
+        "A raw filename",
+        "A class label only",
+        "A text prompt"
+      ],
+      "answer": 0,
+      "explanation": "Feature vectors encode measurable characteristics.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q31",
+      "lecture": 3
+    },
+    {
+      "q": "Feature matching compares:",
+      "options": [
+        "Descriptors/features from different images",
+        "Only image dimensions",
+        "Only file names",
+        "Only labels"
+      ],
+      "answer": 0,
+      "explanation": "Matching identifies corresponding features.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q32",
+      "lecture": 3
+    },
+    {
+      "q": "Euclidean distance is commonly interpreted so that:",
+      "options": [
+        "Smaller distance means more similar vectors",
+        "Larger distance always means more similar",
+        "Distance is a class label",
+        "Distance cannot compare vectors"
+      ],
+      "answer": 0,
+      "explanation": "Nearby vectors are more similar under Euclidean distance.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q33",
+      "lecture": 3
+    },
+    {
+      "q": "Why normalize feature vectors before some comparisons?",
+      "options": [
+        "To reduce scale effects",
+        "To add labels",
+        "To increase image size",
+        "To create noise"
+      ],
+      "answer": 0,
+      "explanation": "Normalization makes comparisons less dominated by scale.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q34",
+      "lecture": 3
+    },
+    {
+      "q": "Case: Two photos of the same landmark differ in viewpoint. Local feature matching can help by:",
+      "options": [
+        "Finding corresponding distinctive points",
+        "Changing the text prompt",
+        "Increasing token count",
+        "Replacing the camera"
+      ],
+      "answer": 0,
+      "explanation": "Local descriptors support correspondence across images.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q35",
+      "lecture": 3
+    },
+    {
+      "q": "True or False: A descriptor summarizes information around a detected keypoint.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Descriptors characterize local neighborhoods.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q36",
+      "lecture": 3
+    },
+    {
+      "q": "Which task is closest to image retrieval by visual similarity?",
+      "options": [
+        "Compare feature representations and rank nearest matches",
+        "Generate random labels",
+        "Only resize every image",
+        "Use a text tokenizer"
+      ],
+      "answer": 0,
+      "explanation": "Retrieval ranks items using feature similarity.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q37",
+      "lecture": 3
+    },
+    {
+      "q": "Case: Many false matches occur. What can improve reliability?",
+      "options": [
+        "Use a stricter matching criterion/ratio test",
+        "Increase text temperature",
+        "Remove all features",
+        "Ignore distance"
+      ],
+      "answer": 0,
+      "explanation": "Filtering ambiguous matches reduces false correspondences.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q38",
+      "lecture": 3
+    },
+    {
+      "q": "What does a feature space represent?",
+      "options": [
+        "A coordinate space whose dimensions correspond to features",
+        "The physical camera room",
+        "Only RGB pixels",
+        "A file system"
+      ],
+      "answer": 0,
+      "explanation": "Samples become points/vectors in feature space.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q39",
+      "lecture": 3
+    },
+    {
+      "q": "True or False: Feature selection and feature extraction are exactly the same operation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Selection chooses existing features; extraction transforms/creates representations.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L3Q40",
+      "lecture": 3
+    }
+  ],
+  "4": [
+    {
+      "q": "Before CNNs, classical computer vision commonly relied on:",
+      "options": [
+        "Handcrafted features + a separate classifier such as SVM",
+        "Only fully connected neural networks",
+        "Only generative models",
+        "No feature extraction at all"
+      ],
+      "answer": 0,
+      "explanation": "The lecture contrasts handcrafted features such as SIFT/HOG + classical classifiers with CNN-based learned features.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q01",
+      "lecture": 4
+    },
+    {
+      "q": "CNN kernels are pre-computed and fixed before training.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False. A key CNN advantage is that kernel/filter coefficients are learned from data through training/backpropagation.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L4Q02",
+      "lecture": 4
+    },
+    {
+      "q": "What is the best description of hierarchical feature learning in CNNs?",
+      "options": [
+        "Every layer detects exactly the same features",
+        "Early layers learn simple features and deeper layers combine them into more complex features",
+        "Only the final layer learns anything",
+        "Features are manually designed at every layer"
+      ],
+      "answer": 1,
+      "explanation": "The lecture presents a hierarchy such as edges → textures/corners → object parts → whole objects.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q03",
+      "lecture": 4
+    },
+    {
+      "q": "Local connectivity means that:",
+      "options": [
+        "Each neuron connects to every pixel in the image",
+        "Each neuron focuses on a small local region of the input",
+        "All neurons share one output",
+        "The network can only process grayscale images"
+      ],
+      "answer": 1,
+      "explanation": "CNN neurons typically operate on local receptive regions instead of connecting to the whole image.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q04",
+      "lecture": 4
+    },
+    {
+      "q": "Weight sharing in CNNs means:",
+      "options": [
+        "Every spatial location learns a completely different kernel",
+        "The same kernel weights are reused across different spatial locations",
+        "All layers have the same number of neurons",
+        "All inputs must have the same pixel value"
+      ],
+      "answer": 1,
+      "explanation": "A learned detector can scan the whole image using the same kernel weights.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q05",
+      "lecture": 4
+    },
+    {
+      "q": "The output of a convolution filter is commonly called a:",
+      "options": [
+        "Feature map",
+        "Label map",
+        "Loss vector",
+        "Training epoch"
+      ],
+      "answer": 0,
+      "explanation": "A feature map shows where and how strongly a learned pattern responds across the image.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q06",
+      "lecture": 4
+    },
+    {
+      "q": "In a CNN, a convolution kernel is primarily different from a classical fixed edge filter because:",
+      "options": [
+        "CNN kernels are always larger",
+        "CNN kernels are learned from data",
+        "CNN kernels cannot detect edges",
+        "CNN kernels work only on binary images"
+      ],
+      "answer": 1,
+      "explanation": "The lecture explicitly contrasts hard-coded classical kernels with learned CNN kernels.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q07",
+      "lecture": 4
+    },
+    {
+      "q": "Stride controls:",
+      "options": [
+        "How many classes the model predicts",
+        "How much the kernel moves at each step",
+        "How many images are in one batch",
+        "How many epochs are used"
+      ],
+      "answer": 1,
+      "explanation": "Stride is the spatial jump of the kernel.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q08",
+      "lecture": 4
+    },
+    {
+      "q": "Which statement about stride is correct?",
+      "options": [
+        "Smaller stride usually preserves more spatial detail; larger stride compresses faster",
+        "Smaller stride always removes more detail",
+        "Larger stride always increases output size",
+        "Stride has no effect on spatial output size"
+      ],
+      "answer": 0,
+      "explanation": "This exact relationship appears in the quiz feedback.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q09",
+      "lecture": 4
+    },
+    {
+      "q": "For input size N=7, kernel K=3, stride S=1, padding P=0, what is the output size?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "(N-K+2P)/S + 1 = (7-3+0)/1 + 1 = 5.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q10",
+      "lecture": 4
+    },
+    {
+      "q": "Zero padding is mainly used to:",
+      "options": [
+        "Add zeros around image boundaries and control output spatial size",
+        "Convert an image to grayscale",
+        "Normalize pixels to 0–1",
+        "Replace the activation function"
+      ],
+      "answer": 0,
+      "explanation": "Padding adds border values, often zeros, and can help preserve spatial dimensions.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q11",
+      "lecture": 4
+    },
+    {
+      "q": "Without non-linear activation functions, stacking convolution layers gives the network the full hierarchical power of CNNs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False. The lecture emphasizes that non-linearity is needed; chaining linear operations alone does not create the same representational power.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L4Q12",
+      "lecture": 4
+    },
+    {
+      "q": "ReLU is defined as:",
+      "options": [
+        "ReLU(x)=x²",
+        "ReLU(x)=max(0,x)",
+        "ReLU(x)=1/(1+e^x)",
+        "ReLU(x)=mean(x)"
+      ],
+      "answer": 1,
+      "explanation": "ReLU keeps positive values and maps negative values to zero.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q13",
+      "lecture": 4
+    },
+    {
+      "q": "The main role of ReLU in CNNs is to:",
+      "options": [
+        "Add non-linearity",
+        "Increase image resolution",
+        "Compute the loss",
+        "Perform pooling"
+      ],
+      "answer": 0,
+      "explanation": "Activation functions add non-linearity so deeper layers can learn complex patterns.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q14",
+      "lecture": 4
+    },
+    {
+      "q": "Which statement is most accurate about the net input of a neuron?",
+      "options": [
+        "The activation function itself computes the weighted sum and bias",
+        "The weighted sum plus bias is computed first, then the activation function is applied",
+        "Pooling computes the weighted sum",
+        "Softmax computes the convolution"
+      ],
+      "answer": 1,
+      "explanation": "The quiz includes a trap around this distinction: net input is computed before the activation function is applied.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q15",
+      "lecture": 4
+    },
+    {
+      "q": "What problem does LeakyReLU mainly try to reduce?",
+      "options": [
+        "Dying ReLU",
+        "Over-pooling",
+        "Too many classes",
+        "Image resizing"
+      ],
+      "answer": 0,
+      "explanation": "LeakyReLU keeps a small slope for negative inputs, helping neurons avoid permanently zero gradients.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q16",
+      "lecture": 4
+    },
+    {
+      "q": "Max Pooling mainly takes:",
+      "options": [
+        "The average value in each local window",
+        "The maximum value in each local window",
+        "The minimum value in each local window",
+        "The first value in each local window"
+      ],
+      "answer": 1,
+      "explanation": "Max Pooling preserves the strongest activation within each pooling window.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q17",
+      "lecture": 4
+    },
+    {
+      "q": "If a feature activates anywhere in the entire input image, Max Pooling will always keep the output high.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False. Max Pooling works locally, window by window, not over the whole image at once.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L4Q18",
+      "lecture": 4
+    },
+    {
+      "q": "Max Pooling ignores the exact position of the maximum activation inside its local window.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True in the course framing: it keeps the maximum value, not its exact within-window coordinate.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L4Q19",
+      "lecture": 4
+    },
+    {
+      "q": "Which pooling method best answers: “Is a strong feature present somewhere in this local window?”",
+      "options": [
+        "Average Pooling",
+        "Max Pooling",
+        "Flattening",
+        "Softmax"
+      ],
+      "answer": 1,
+      "explanation": "Max Pooling preserves the strongest activation in a local region.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q20",
+      "lecture": 4
+    },
+    {
+      "q": "Flattening converts:",
+      "options": [
+        "A 3D feature tensor into a 1D vector",
+        "A 1D vector into an image",
+        "A class probability into a kernel",
+        "A kernel into a loss function"
+      ],
+      "answer": 0,
+      "explanation": "Flatten is a reshape operation before fully connected layers.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q21",
+      "lecture": 4
+    },
+    {
+      "q": "If the final feature tensor is 6×6×16, how many values are produced after Flatten?",
+      "options": [
+        "96",
+        "256",
+        "576",
+        "1024"
+      ],
+      "answer": 2,
+      "explanation": "6×6×16 = 576.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q22",
+      "lecture": 4
+    },
+    {
+      "q": "A Fully Connected (Dense) layer is called “fully connected” because:",
+      "options": [
+        "Every neuron connects to every element from the previous vector",
+        "Every neuron uses the same kernel",
+        "Every image is duplicated",
+        "Every class has equal probability"
+      ],
+      "answer": 0,
+      "explanation": "Dense layers combine learned high-level features by connecting to all inputs from the previous vector.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q23",
+      "lecture": 4
+    },
+    {
+      "q": "Softmax is most naturally used when we want:",
+      "options": [
+        "A probability distribution across multiple classes",
+        "Only image resizing",
+        "A single local maximum",
+        "A convolution kernel"
+      ],
+      "answer": 0,
+      "explanation": "Softmax converts class scores into probabilities that sum to 1.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q24",
+      "lecture": 4
+    },
+    {
+      "q": "In the Lab 4 Cat-vs-Dog model, why is a sigmoid output appropriate?",
+      "options": [
+        "Because the task is binary classification",
+        "Because sigmoid performs convolution",
+        "Because the input has 3 RGB channels",
+        "Because sigmoid performs pooling"
+      ],
+      "answer": 0,
+      "explanation": "Lab 4 uses one output neuron with sigmoid for Cat vs Dog binary classification.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q25",
+      "lecture": 4
+    },
+    {
+      "q": "What does dividing image pixel values by 255.0 do in Lab 4?",
+      "options": [
+        "Normalizes the pixel range from 0–255 to 0–1",
+        "Converts RGB to grayscale",
+        "Adds zero padding",
+        "Creates more filters"
+      ],
+      "answer": 0,
+      "explanation": "The lab explicitly normalizes pixel values to a 0–1 range.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q26",
+      "lecture": 4
+    },
+    {
+      "q": "In Lab 4, which architecture sequence is closest to the implemented model?",
+      "options": [
+        "Conv2D → MaxPool → Conv2D → MaxPool → Flatten → Dense → Sigmoid",
+        "Flatten → Conv2D → Softmax → Pool",
+        "SVM → Conv2D → Dense",
+        "MaxPool → SIFT → RNN"
+      ],
+      "answer": 0,
+      "explanation": "This matches the actual Cat-vs-Dog CNN structure in the notebook.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q27",
+      "lecture": 4
+    },
+    {
+      "q": "Which item in Lab 4 measures how wrong the prediction is?",
+      "options": [
+        "Loss function",
+        "Stride",
+        "Kernel size",
+        "Batch size"
+      ],
+      "answer": 0,
+      "explanation": "Binary cross-entropy is used as the loss function for the binary classification task.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q28",
+      "lecture": 4
+    },
+    {
+      "q": "Which item updates model parameters using the gradients?",
+      "options": [
+        "Optimizer",
+        "Pooling layer",
+        "Flatten layer",
+        "Histogram"
+      ],
+      "answer": 0,
+      "explanation": "The optimizer, Adam in Lab 4, updates weights to reduce loss.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q29",
+      "lecture": 4
+    },
+    {
+      "q": "One epoch means:",
+      "options": [
+        "One complete pass through the training dataset",
+        "One image only",
+        "One filter only",
+        "One class only"
+      ],
+      "answer": 0,
+      "explanation": "An epoch is one full pass over the training data.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L4Q30",
+      "lecture": 4
+    },
+    {
+      "q": "Why does convolution reduce parameters compared with a fully connected layer on an image?",
+      "options": [
+        "Local connectivity and weight sharing",
+        "It removes all weights",
+        "It uses only one pixel",
+        "It has no training"
+      ],
+      "answer": 0,
+      "explanation": "CNNs reuse kernels locally.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q31",
+      "lecture": 4
+    },
+    {
+      "q": "Case: Input 32×32, kernel 3, stride 1, padding 1. Output spatial size is:",
+      "options": [
+        "32×32",
+        "30×30",
+        "34×34",
+        "16×16"
+      ],
+      "answer": 0,
+      "explanation": "Same padding with stride 1 preserves size.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q32",
+      "lecture": 4
+    },
+    {
+      "q": "What does increasing the number of convolution filters mainly increase?",
+      "options": [
+        "Number of learned feature maps/channels",
+        "Image filename length",
+        "Number of labels automatically",
+        "Token count"
+      ],
+      "answer": 0,
+      "explanation": "Each filter produces a feature map.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q33",
+      "lecture": 4
+    },
+    {
+      "q": "True or False: Pooling layers normally contain trainable kernel weights like Conv2D filters.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "Standard max/average pooling has no learned filter weights.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q34",
+      "lecture": 4
+    },
+    {
+      "q": "Why is Flatten commonly placed before Dense layers?",
+      "options": [
+        "To convert spatial feature maps into a vector",
+        "To add padding",
+        "To normalize labels",
+        "To detect edges manually"
+      ],
+      "answer": 0,
+      "explanation": "Dense layers expect vector-like inputs.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q35",
+      "lecture": 4
+    },
+    {
+      "q": "Case: Binary Cat-vs-Dog classifier uses one output neuron. Suitable activation?",
+      "options": [
+        "Sigmoid",
+        "Softmax with 1000 outputs",
+        "ReLU only",
+        "No activation"
+      ],
+      "answer": 0,
+      "explanation": "Sigmoid is common for one-output binary classification.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q36",
+      "lecture": 4
+    },
+    {
+      "q": "What is the role of the optimizer during training?",
+      "options": [
+        "Update weights to reduce the loss",
+        "Choose image colors",
+        "Create labels",
+        "Resize inputs"
+      ],
+      "answer": 0,
+      "explanation": "The optimizer applies parameter updates.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q37",
+      "lecture": 4
+    },
+    {
+      "q": "True or False: One epoch means one complete pass through the training dataset.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "That is the definition used in the lab.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q38",
+      "lecture": 4
+    },
+    {
+      "q": "Case: Training accuracy rises but validation accuracy falls. This suggests:",
+      "options": [
+        "Overfitting",
+        "Under-sampling only",
+        "Tokenization",
+        "Perfect generalization"
+      ],
+      "answer": 0,
+      "explanation": "Diverging train/validation performance is a classic overfitting sign.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q39",
+      "lecture": 4
+    },
+    {
+      "q": "Which component introduces non-linearity after convolution?",
+      "options": [
+        "Activation function such as ReLU",
+        "Flatten",
+        "Batch size",
+        "File loader"
+      ],
+      "answer": 0,
+      "explanation": "ReLU enables nonlinear representations.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L4Q40",
+      "lecture": 4
+    }
+  ],
+  "5": [
+    {
+      "q": "What is Natural Language Processing (NLP)?",
+      "options": [
+        "A field that only generates text",
+        "A branch of AI that enables machines to read, understand, interpret, and generate human language",
+        "A database for storing vocabulary",
+        "A programming language"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q01",
+      "lecture": 5
+    },
+    {
+      "q": "True or False: NLP includes both Natural Language Understanding (NLU) and Natural Language Generation (NLG).",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L5Q02",
+      "lecture": 5
+    },
+    {
+      "q": "A prompt is best defined as:",
+      "options": [
+        "A permanent memory inside the model",
+        "A training dataset",
+        "A text or command given to a generative AI tool to elicit a desired response",
+        "A type of neural network layer"
+      ],
+      "answer": 2,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q03",
+      "lecture": 5
+    },
+    {
+      "q": "Modern LLMs are mainly associated with which architecture?",
+      "options": [
+        "Decision Tree",
+        "Relational Database",
+        "Manual Rule Table",
+        "Transformer"
+      ],
+      "answer": 3,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q04",
+      "lecture": 5
+    },
+    {
+      "q": "At their core, LLMs generate text mainly by repeatedly predicting:",
+      "options": [
+        "The exact total word count",
+        "The most probable next word or token",
+        "The user’s identity",
+        "A fixed database answer"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q05",
+      "lecture": 5
+    },
+    {
+      "q": "Which statement best distinguishes Generative AI from Traditional AI in this lecture?",
+      "options": [
+        "Traditional AI creates content; Generative AI only classifies",
+        "They are exactly the same",
+        "Traditional AI mainly analyzes/predicts, while Generative AI creates new content from learned patterns",
+        "Generative AI cannot process text"
+      ],
+      "answer": 2,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q06",
+      "lecture": 5
+    },
+    {
+      "q": "Which level of linguistic analysis focuses on morphemes and word construction?",
+      "options": [
+        "Pragmatics",
+        "Morphology",
+        "Semantics",
+        "Syntax"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q07",
+      "lecture": 5
+    },
+    {
+      "q": "Which level deals with the internal structure of a sentence and grammar?",
+      "options": [
+        "Morphology",
+        "Pragmatics",
+        "Semantics",
+        "Syntactic analysis"
+      ],
+      "answer": 3,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q08",
+      "lecture": 5
+    },
+    {
+      "q": "Which level deals with literal meaning?",
+      "options": [
+        "Semantics",
+        "Pragmatics",
+        "Morphology",
+        "Tokenization"
+      ],
+      "answer": 0,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q09",
+      "lecture": 5
+    },
+    {
+      "q": "Which level deals with meaning in a particular context?",
+      "options": [
+        "Morphology",
+        "Semantics",
+        "Pragmatics",
+        "Stemming"
+      ],
+      "answer": 2,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q10",
+      "lecture": 5
+    },
+    {
+      "q": "Tokenization means:",
+      "options": [
+        "Translating one language to another",
+        "Breaking text into smaller processable units called tokens",
+        "Assigning noun/verb/adjective labels",
+        "Removing all punctuation"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q11",
+      "lecture": 5
+    },
+    {
+      "q": "POS Tagging is used to:",
+      "options": [
+        "Translate text",
+        "Find documents",
+        "Remove suffixes",
+        "Assign grammatical categories such as noun, verb, or adjective"
+      ],
+      "answer": 3,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q12",
+      "lecture": 5
+    },
+    {
+      "q": "True or False: Stop words are removed mainly in order to assign grammatical categories to words.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L5Q13",
+      "lecture": 5
+    },
+    {
+      "q": "Which statement best describes stemming?",
+      "options": [
+        "It always finds the valid dictionary form",
+        "It performs translation",
+        "It removes suffixes to obtain an approximate stem",
+        "It classifies sentiment"
+      ],
+      "answer": 2,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q14",
+      "lecture": 5
+    },
+    {
+      "q": "How is lemmatization different from simple stemming?",
+      "options": [
+        "It ignores grammar and context",
+        "It finds a valid base form using dictionary-like linguistic knowledge and context",
+        "It only removes punctuation",
+        "It converts text to an image"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q15",
+      "lecture": 5
+    },
+    {
+      "q": "Parsing is used to:",
+      "options": [
+        "Analyze grammatical structure and relationships between words",
+        "Remove frequent words",
+        "Detect sentiment",
+        "Generate images"
+      ],
+      "answer": 0,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q16",
+      "lecture": 5
+    },
+    {
+      "q": "A system converts a legal contract into JSON containing parties, date, governing law, and payment amount. Which NLP task is this?",
+      "options": [
+        "Information Retrieval",
+        "Sentiment Analysis",
+        "Information Extraction",
+        "Machine Translation"
+      ],
+      "answer": 2,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q17",
+      "lecture": 5
+    },
+    {
+      "q": "A search engine returns the most relevant documents for a user query. This is:",
+      "options": [
+        "Information Extraction",
+        "Information Retrieval",
+        "Stemming",
+        "POS Tagging"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q18",
+      "lecture": 5
+    },
+    {
+      "q": "Which statement best describes Zero-Shot Information Extraction?",
+      "options": [
+        "It requires thousands of labeled examples for every new field",
+        "It only searches file names",
+        "It generates images from text",
+        "It extracts structured information for new target categories without category-specific training examples"
+      ],
+      "answer": 3,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q19",
+      "lecture": 5
+    },
+    {
+      "q": "True or False: Information Extraction and text generation are mutually exclusive tasks for an LLM.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L5Q20",
+      "lecture": 5
+    },
+    {
+      "q": "A system finds relevant external documents and then uses an LLM to generate a grounded answer. This best describes:",
+      "options": [
+        "RAG",
+        "POS Tagging",
+        "Morphological Parsing",
+        "Stemming"
+      ],
+      "answer": 0,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q21",
+      "lecture": 5
+    },
+    {
+      "q": "Which NLP task identifies positive, negative, or neutral attitudes in text?",
+      "options": [
+        "Information Retrieval",
+        "Question Answering",
+        "Sentiment Analysis",
+        "Parsing"
+      ],
+      "answer": 2,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q22",
+      "lecture": 5
+    },
+    {
+      "q": "Which approach is associated with learning-based sentiment analysis in the lecture?",
+      "options": [
+        "Manually drawing each word",
+        "Training a classifier on annotated texts using algorithms such as SVM or KNN",
+        "Deleting all documents",
+        "Using only physical sensors"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q23",
+      "lecture": 5
+    },
+    {
+      "q": "In the sentence “The battery life is NOT great,” what is the main risk of blindly removing stop words?",
+      "options": [
+        "The sentence becomes longer",
+        "The model learns more colors",
+        "Removing “NOT” may reverse the sentiment meaning",
+        "It converts the text into an image"
+      ],
+      "answer": 2,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q24",
+      "lecture": 5
+    },
+    {
+      "q": "A financial NLP pipeline removes all numbers from: “Q4 margins showed a 12.5% reduction, yielding 850000 dollars.” What is the main problem?",
+      "options": [
+        "The text becomes more formal",
+        "Important quantitative information may be lost",
+        "It improves all financial tasks",
+        "It performs translation"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q25",
+      "lecture": 5
+    },
+    {
+      "q": "Which sequence best represents the three core components of a QA system in the lecture?",
+      "options": [
+        "Tokenization → Stemming → Translation",
+        "Morphology → Pragmatics → Generation",
+        "Question Classification → Information Retrieval → Answer Extraction",
+        "POS Tagging → Image Segmentation → Ranking"
+      ],
+      "answer": 2,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q26",
+      "lecture": 5
+    },
+    {
+      "q": "Machine Translation is:",
+      "options": [
+        "Using software to translate text or speech from one language to another",
+        "Extracting only dates from a document",
+        "Finding documents by keywords only",
+        "Assigning grammatical categories"
+      ],
+      "answer": 0,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q27",
+      "lecture": 5
+    },
+    {
+      "q": "Which progression best reflects the evolution of Machine Translation in the lecture?",
+      "options": [
+        "CNN → SVM → KNN",
+        "Tokenization → Parsing → Segmentation",
+        "Rule-based only → no later development",
+        "Rule-based/Statistical → Neural MT → LLM-based MT"
+      ],
+      "answer": 3,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q28",
+      "lecture": 5
+    },
+    {
+      "q": "A doctor-patient conversation is analyzed to identify where misunderstandings occurred. Which area best fits?",
+      "options": [
+        "Stemming",
+        "Discourse Analysis",
+        "Machine Translation",
+        "Image Processing"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L5Q29",
+      "lecture": 5
+    },
+    {
+      "q": "True or False: The same preprocessing recipe should always be used for sentiment analysis, information retrieval, financial audit, and spam detection.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "This follows the terminology and application style used in Lecture 5 and its supplied quiz.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L5Q30",
+      "lecture": 5
+    },
+    {
+      "q": "Which preprocessing step breaks text into smaller units such as words/subwords?",
+      "options": [
+        "Tokenization",
+        "Pooling",
+        "Convolution",
+        "Padding an image"
+      ],
+      "answer": 0,
+      "explanation": "Tokenization segments text.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q31",
+      "lecture": 5
+    },
+    {
+      "q": "Lemmatization aims to:",
+      "options": [
+        "Return a linguistically valid base form",
+        "Randomly shorten words",
+        "Translate text",
+        "Detect image edges"
+      ],
+      "answer": 0,
+      "explanation": "Lemmatization uses vocabulary/morphology to obtain lemmas.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q32",
+      "lecture": 5
+    },
+    {
+      "q": "Named Entity Recognition is a form of:",
+      "options": [
+        "Information Extraction",
+        "Image Segmentation",
+        "Pooling",
+        "GAN training"
+      ],
+      "answer": 0,
+      "explanation": "NER extracts structured entities from text.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q33",
+      "lecture": 5
+    },
+    {
+      "q": "Case: Search documents relevant to 'data privacy law'. Which task?",
+      "options": [
+        "Information Retrieval",
+        "Sentiment Analysis",
+        "Machine Translation",
+        "Image Classification"
+      ],
+      "answer": 0,
+      "explanation": "IR retrieves relevant documents.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q34",
+      "lecture": 5
+    },
+    {
+      "q": "True or False: Pragmatic analysis considers meaning in context.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Pragmatics concerns contextual meaning.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q35",
+      "lecture": 5
+    },
+    {
+      "q": "Which task determines whether a review is positive, negative, or neutral?",
+      "options": [
+        "Sentiment Analysis",
+        "Parsing only",
+        "OCR",
+        "Convolution"
+      ],
+      "answer": 0,
+      "explanation": "Sentiment analysis classifies opinion polarity.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q36",
+      "lecture": 5
+    },
+    {
+      "q": "Why might URLs be removed during text preprocessing?",
+      "options": [
+        "They may be noise for some downstream tasks",
+        "They always improve grammar",
+        "They are image pixels",
+        "They create labels"
+      ],
+      "answer": 0,
+      "explanation": "The appropriate preprocessing depends on the task.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q37",
+      "lecture": 5
+    },
+    {
+      "q": "Case: In 'not great', blindly removing 'not' may hurt:",
+      "options": [
+        "Sentiment meaning",
+        "Image resolution",
+        "Token count only",
+        "Corner detection"
+      ],
+      "answer": 0,
+      "explanation": "Negation can reverse sentiment.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q38",
+      "lecture": 5
+    },
+    {
+      "q": "True or False: Stemming can produce forms that are not valid dictionary words.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Stemming is rule-based chopping and can yield non-words.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q39",
+      "lecture": 5
+    },
+    {
+      "q": "Which linguistic level studies sentence structure and grammar?",
+      "options": [
+        "Syntactic",
+        "Morphological",
+        "Pragmatic only",
+        "Visual"
+      ],
+      "answer": 0,
+      "explanation": "Syntax concerns grammatical structure.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L5Q40",
+      "lecture": 5
+    }
+  ],
+  "6": [
+    {
+      "q": "What is a Large Language Model (LLM) at its core?",
+      "options": [
+        "A deterministic rule-based expert system",
+        "A database of verified facts",
+        "A search engine",
+        "A next-token predictor"
+      ],
+      "answer": 3,
+      "explanation": "At its core, the LLM repeatedly predicts the next token.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q01",
+      "lecture": 6
+    },
+    {
+      "q": "A token must always be a complete word.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "A token can be a word, subword, or symbol depending on the tokenizer.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L6Q02",
+      "lecture": 6
+    },
+    {
+      "q": "Which set correctly defines LLM scale?",
+      "options": [
+        "Parameters, data, and compute",
+        "Encoder, decoder, and attention",
+        "Tokens, prompts, and outputs",
+        "Vocabulary, context, and temperature"
+      ],
+      "answer": 0,
+      "explanation": "Scale in the lecture is parameters + data + compute.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q03",
+      "lecture": 6
+    },
+    {
+      "q": "What does Generality mean?",
+      "options": [
+        "The model gives general answers",
+        "One pre-trained model can adapt to many tasks",
+        "The model has no task boundaries",
+        "The model always uses general-purpose data"
+      ],
+      "answer": 1,
+      "explanation": "Generality means one pre-trained model supports many tasks.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q04",
+      "lecture": 6
+    },
+    {
+      "q": "In-context learning requires gradient updates to the model weights during the prompt.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "In-context learning uses prompt examples without changing weights.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L6Q05",
+      "lecture": 6
+    },
+    {
+      "q": "Which is an LLM limitation?",
+      "options": [
+        "Cannot summarize text",
+        "Cannot generate code",
+        "May hallucinate plausible but wrong content",
+        "Cannot extract information"
+      ],
+      "answer": 2,
+      "explanation": "Hallucination is a key reliability limitation.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q06",
+      "lecture": 6
+    },
+    {
+      "q": "The model's context window is best described as:",
+      "options": [
+        "Permanent long-term memory",
+        "Only the latest message",
+        "Working memory containing what it can currently see",
+        "A database of verified answers"
+      ],
+      "answer": 2,
+      "explanation": "The context window is the model's current working context.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q07",
+      "lecture": 6
+    },
+    {
+      "q": "What is the main role of Token Embedding?",
+      "options": [
+        "Add order information",
+        "Convert a token into a vector",
+        "Prevent future-token access",
+        "Choose the final class label"
+      ],
+      "answer": 1,
+      "explanation": "Token embedding maps token IDs to learned vectors.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q08",
+      "lecture": 6
+    },
+    {
+      "q": "Why might embeddings use dimensions such as 512, 768, or 4096?",
+      "options": [
+        "To replace training data",
+        "To provide capacity for fine-grained distinctions",
+        "To force all tokens to mean the same thing",
+        "To remove the need for a vocabulary"
+      ],
+      "answer": 1,
+      "explanation": "Higher-dimensional spaces can represent more nuanced distinctions.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q09",
+      "lecture": 6
+    },
+    {
+      "q": "What does Positional Encoding add?",
+      "options": [
+        "Order information",
+        "A new vocabulary",
+        "External knowledge",
+        "Ground-truth labels"
+      ],
+      "answer": 0,
+      "explanation": "It provides position/order information to token representations.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q10",
+      "lecture": 6
+    },
+    {
+      "q": "Self-attention helps relate tokens to other tokens in the same sequence.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "That is the key role of self-attention.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L6Q11",
+      "lecture": 6
+    },
+    {
+      "q": "In Q, K, V attention, which is the best intuition for Query?",
+      "options": [
+        "The information contributed",
+        "What the token is looking for",
+        "The token's final probability",
+        "The token's absolute position"
+      ],
+      "answer": 1,
+      "explanation": "Query represents what the current token is seeking.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q12",
+      "lecture": 6
+    },
+    {
+      "q": "In attention, Query is primarily compared with:",
+      "options": [
+        "Value",
+        "Position",
+        "Key",
+        "Decoder output"
+      ],
+      "answer": 2,
+      "explanation": "Attention scores come from comparing Q with K.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q13",
+      "lecture": 6
+    },
+    {
+      "q": "Which formula matches Scaled Dot-Product Attention scores?",
+      "options": [
+        "Q + K + V",
+        "(Q × Kᵀ) / √dₖ",
+        "Q × Vᵀ",
+        "softmax(V)"
+      ],
+      "answer": 1,
+      "explanation": "The lecture gives Scores = (Q × Kᵀ) / √dₖ.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q14",
+      "lecture": 6
+    },
+    {
+      "q": "Multi-head attention runs several attention heads sequentially.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The heads run in parallel and can learn different relationships.",
+      "type": "True / False",
+      "source": "Provided lecture quiz",
+      "id": "L6Q15",
+      "lecture": 6
+    },
+    {
+      "q": "What is the main role of the Feed-Forward Network (FFN)?",
+      "options": [
+        "Retrieve external documents",
+        "Refine each token representation",
+        "Add token order",
+        "Mask future tokens"
+      ],
+      "answer": 1,
+      "explanation": "The FFN refines each token representation independently.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q16",
+      "lecture": 6
+    },
+    {
+      "q": "Match: Encoder",
+      "options": [
+        "Generates output tokens",
+        "Reads and represents the input sequence",
+        "Prevents looking ahead",
+        "Lets decoder attend to encoder outputs"
+      ],
+      "answer": 1,
+      "explanation": "Encoder reads and represents the input.",
+      "type": "Matching-style",
+      "source": "Provided lecture quiz",
+      "id": "L6Q17",
+      "lecture": 6
+    },
+    {
+      "q": "Match: Decoder",
+      "options": [
+        "Generates output tokens",
+        "Adds positional information",
+        "Creates the vocabulary",
+        "Performs tokenization only"
+      ],
+      "answer": 0,
+      "explanation": "Decoder generates output tokens.",
+      "type": "Matching-style",
+      "source": "Provided lecture quiz",
+      "id": "L6Q18",
+      "lecture": 6
+    },
+    {
+      "q": "Match: Masked Self-Attention",
+      "options": [
+        "Retrieves external data",
+        "Prevents looking ahead during generation",
+        "Converts tokens to vectors",
+        "Adds more parameters"
+      ],
+      "answer": 1,
+      "explanation": "Masking blocks access to future tokens.",
+      "type": "Matching-style",
+      "source": "Provided lecture quiz",
+      "id": "L6Q19",
+      "lecture": 6
+    },
+    {
+      "q": "Match: Cross-Attention",
+      "options": [
+        "Allows decoder to look at encoder outputs",
+        "Adds order information",
+        "Predicts sentiment",
+        "Runs only in the encoder"
+      ],
+      "answer": 0,
+      "explanation": "Cross-attention connects decoder processing to encoder representations.",
+      "type": "Matching-style",
+      "source": "Provided lecture quiz",
+      "id": "L6Q20",
+      "lecture": 6
+    },
+    {
+      "q": "Why are target tokens shifted right during decoder training?",
+      "options": [
+        "To increase temperature",
+        "To prevent cheating by exposing future tokens",
+        "To reduce vocabulary size",
+        "To make embeddings smaller"
+      ],
+      "answer": 1,
+      "explanation": "The decoder learns to predict each next token from previous tokens.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q21",
+      "lecture": 6
+    },
+    {
+      "q": "Case: A company wants answers from fresh private internal documents not present in training data. Best technique?",
+      "options": [
+        "High temperature",
+        "Role prompting",
+        "RAG",
+        "Zero-shot only"
+      ],
+      "answer": 2,
+      "explanation": "RAG retrieves relevant external/private information and grounds generation.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q22",
+      "lecture": 6
+    },
+    {
+      "q": "Case: A team wants to classify reviews Positive/Negative/Neutral and has not tried examples yet. Best starting approach?",
+      "options": [
+        "Self-consistency",
+        "RAG",
+        "Zero-shot prompting",
+        "Tree-of-Thoughts"
+      ],
+      "answer": 2,
+      "explanation": "For a simple common task, zero-shot is the recommended first try.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q23",
+      "lecture": 6
+    },
+    {
+      "q": "A developer wants extracted fields passed directly into software. Best output format?",
+      "options": [
+        "Free-form prose",
+        "JSON or XML",
+        "A long explanation",
+        "High-temperature text"
+      ],
+      "answer": 1,
+      "explanation": "Machine-readable structured output such as JSON/XML is preferred.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q24",
+      "lecture": 6
+    },
+    {
+      "q": "Which statement about temperature is correct?",
+      "options": [
+        "Low temperature guarantees factual correctness",
+        "Low temperature makes output more precise and repeatable",
+        "High temperature increases context-window size",
+        "High temperature removes hallucination"
+      ],
+      "answer": 1,
+      "explanation": "Low temperature generally makes outputs more precise/repeatable, but does not guarantee factual correctness.",
+      "type": "MCQ",
+      "source": "Provided lecture quiz",
+      "id": "L6Q25",
+      "lecture": 6
+    },
+    {
+      "q": "Why divide attention scores by √dₖ?",
+      "options": [
+        "To control score magnitude before softmax",
+        "To add positions",
+        "To retrieve documents",
+        "To change vocabulary"
+      ],
+      "answer": 0,
+      "explanation": "Scaling stabilizes dot-product attention.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L6Q26",
+      "lecture": 6
+    },
+    {
+      "q": "What does the Value vector represent intuitively?",
+      "options": [
+        "Information contributed if attended to",
+        "What the token searches for",
+        "Only token position",
+        "The final loss"
+      ],
+      "answer": 0,
+      "explanation": "Values carry the information combined by attention.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L6Q27",
+      "lecture": 6
+    },
+    {
+      "q": "True or False: Decoder masked self-attention prevents access to future target tokens.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Causal masking blocks future positions.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L6Q28",
+      "lecture": 6
+    },
+    {
+      "q": "Case: Model must answer using a newly updated policy PDF. Best architecture addition?",
+      "options": [
+        "RAG",
+        "Higher temperature",
+        "More random sampling",
+        "Remove context"
+      ],
+      "answer": 0,
+      "explanation": "RAG grounds answers in retrieved external documents.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L6Q29",
+      "lecture": 6
+    },
+    {
+      "q": "What is an embedding?",
+      "options": [
+        "A dense numerical vector representation",
+        "A web browser",
+        "A hard-coded rule",
+        "A loss function"
+      ],
+      "answer": 0,
+      "explanation": "Embeddings map items into vector space.",
+      "type": "MCQ",
+      "source": "Lecture/Lab fill",
+      "id": "L6Q30",
+      "lecture": 6
+    },
+    {
+      "q": "Semantic retrieval mainly ranks chunks by:",
+      "options": [
+        "Meaning similarity in embedding space",
+        "Filename length",
+        "Random order",
+        "Image brightness"
+      ],
+      "answer": 0,
+      "explanation": "Semantic retrieval compares vector meaning.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q31",
+      "lecture": 6
+    },
+    {
+      "q": "Why chunk long documents for RAG?",
+      "options": [
+        "To retrieve manageable relevant passages that fit context",
+        "To increase hallucination",
+        "To remove all semantics",
+        "To train a GAN"
+      ],
+      "answer": 0,
+      "explanation": "Chunking supports targeted retrieval and context limits.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q32",
+      "lecture": 6
+    },
+    {
+      "q": "Case: Retrieved chunks are lexically different but semantically related. Which method helps?",
+      "options": [
+        "Embedding-based semantic search",
+        "Exact string matching only",
+        "Histogram equalization",
+        "Pooling"
+      ],
+      "answer": 0,
+      "explanation": "Embeddings capture semantic similarity.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q33",
+      "lecture": 6
+    },
+    {
+      "q": "True or False: RAG changes the base model weights every time a document is retrieved.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "RAG augments context; it does not require weight updates.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q34",
+      "lecture": 6
+    },
+    {
+      "q": "Which component turns attention scores into normalized weights?",
+      "options": [
+        "Softmax",
+        "ReLU",
+        "Max pooling",
+        "SVM"
+      ],
+      "answer": 0,
+      "explanation": "Softmax normalizes attention scores.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q35",
+      "lecture": 6
+    },
+    {
+      "q": "What is the main benefit of multi-head attention?",
+      "options": [
+        "Different heads can learn different relationships in parallel",
+        "It guarantees truth",
+        "It removes tokens",
+        "It makes all heads identical"
+      ],
+      "answer": 0,
+      "explanation": "Multiple heads capture diverse relations.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q36",
+      "lecture": 6
+    },
+    {
+      "q": "Case: A model needs machine-readable fields for downstream code. Best requested format?",
+      "options": [
+        "JSON",
+        "Free-form poem",
+        "Unstructured paragraph only",
+        "Image mask"
+      ],
+      "answer": 0,
+      "explanation": "Structured output is easier for software to consume.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q37",
+      "lecture": 6
+    },
+    {
+      "q": "True or False: Low temperature generally makes output more repeatable but does not guarantee factual correctness.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Temperature controls sampling variability, not truth.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q38",
+      "lecture": 6
+    },
+    {
+      "q": "What is the context window?",
+      "options": [
+        "The information/tokens the model can currently attend to",
+        "Permanent verified memory",
+        "Only model parameters",
+        "A database table"
+      ],
+      "answer": 0,
+      "explanation": "It is the model's working context.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q39",
+      "lecture": 6
+    },
+    {
+      "q": "Which statement best distinguishes RAG from fine-tuning?",
+      "options": [
+        "RAG supplies retrieved context at inference; fine-tuning updates model parameters",
+        "They are identical",
+        "RAG only changes temperature",
+        "Fine-tuning only retrieves files"
+      ],
+      "answer": 0,
+      "explanation": "The mechanisms are different.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L6Q40",
+      "lecture": 6
+    }
+  ],
+  "7": [
+    {
+      "q": "In a GAN, the Generator's goal is to:",
+      "options": [
+        "Produce samples that resemble real data",
+        "Classify real labels only",
+        "Retrieve documents",
+        "Tokenize text"
+      ],
+      "answer": 0,
+      "explanation": "The generator learns to synthesize realistic samples.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q01",
+      "lecture": 7
+    },
+    {
+      "q": "The Discriminator's goal is to:",
+      "options": [
+        "Distinguish real samples from generated/fake samples",
+        "Generate tokens",
+        "Resize images",
+        "Perform RAG"
+      ],
+      "answer": 0,
+      "explanation": "The discriminator judges real versus fake.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q02",
+      "lecture": 7
+    },
+    {
+      "q": "GAN training is called adversarial because:",
+      "options": [
+        "Generator and discriminator optimize opposing objectives",
+        "There is no loss function",
+        "Only one network trains",
+        "It uses text prompts"
+      ],
+      "answer": 0,
+      "explanation": "The two networks compete.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q03",
+      "lecture": 7
+    },
+    {
+      "q": "True or False: During a generator update, discriminator weights are typically kept fixed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The generator should receive gradients through the discriminator without updating discriminator parameters in that step.",
+      "type": "True / False",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q04",
+      "lecture": 7
+    },
+    {
+      "q": "What does BCE commonly measure in basic GAN training?",
+      "options": [
+        "Binary real/fake prediction loss",
+        "Image width",
+        "Token similarity",
+        "Number of layers"
+      ],
+      "answer": 0,
+      "explanation": "Binary cross-entropy is used for real/fake objectives.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q05",
+      "lecture": 7
+    },
+    {
+      "q": "Case: The generator produces nearly identical samples repeatedly. This is:",
+      "options": [
+        "Mode collapse",
+        "Tokenization",
+        "Padding",
+        "Semantic retrieval"
+      ],
+      "answer": 0,
+      "explanation": "Mode collapse means low output diversity.",
+      "type": "Case Study",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q06",
+      "lecture": 7
+    },
+    {
+      "q": "Why can GAN training be unstable?",
+      "options": [
+        "The two networks co-evolve and their balance matters",
+        "Images have pixels",
+        "There are always no gradients",
+        "GANs have no parameters"
+      ],
+      "answer": 0,
+      "explanation": "Adversarial dynamics can be difficult to balance.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q07",
+      "lecture": 7
+    },
+    {
+      "q": "A transposed convolution is often used in generators to:",
+      "options": [
+        "Increase spatial resolution / upsample learned feature maps",
+        "Classify text",
+        "Retrieve chunks",
+        "Compute sentiment"
+      ],
+      "answer": 0,
+      "explanation": "Generators commonly upsample latent representations.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q08",
+      "lecture": 7
+    },
+    {
+      "q": "The Generator usually starts from:",
+      "options": [
+        "A latent/random noise vector",
+        "A verified database answer",
+        "A class probability only",
+        "An HTML page"
+      ],
+      "answer": 0,
+      "explanation": "Noise/latent vectors seed generation.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q09",
+      "lecture": 7
+    },
+    {
+      "q": "True or False: A GAN's discriminator is normally kept after training as the main content generator.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The generator is the component used to synthesize new samples.",
+      "type": "True / False",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q10",
+      "lecture": 7
+    },
+    {
+      "q": "What is a key difference between an LLM and a GAN in the lecture framing?",
+      "options": [
+        "LLMs predict token sequences; GANs learn through generator-discriminator competition",
+        "Both are identical architectures",
+        "GANs only retrieve documents",
+        "LLMs require a discriminator"
+      ],
+      "answer": 0,
+      "explanation": "Their core training structures differ.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q11",
+      "lecture": 7
+    },
+    {
+      "q": "Which network receives real samples directly during discriminator training?",
+      "options": [
+        "Discriminator",
+        "Generator only",
+        "Tokenizer",
+        "Retriever"
+      ],
+      "answer": 0,
+      "explanation": "The discriminator compares real and fake examples.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q12",
+      "lecture": 7
+    },
+    {
+      "q": "Case: Discriminator becomes perfect too early and generator gradients become weak. Main concern?",
+      "options": [
+        "Training imbalance / vanishing gradient signal",
+        "Image cropping",
+        "Context overflow",
+        "Stop-word removal"
+      ],
+      "answer": 0,
+      "explanation": "An overly strong discriminator can starve the generator of useful learning signal.",
+      "type": "Case Study",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q13",
+      "lecture": 7
+    },
+    {
+      "q": "True or False: Gradient descent updates parameters in a direction intended to reduce loss.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Optimization uses gradients to reduce the objective.",
+      "type": "True / False",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q14",
+      "lecture": 7
+    },
+    {
+      "q": "What is the role of backpropagation in neural network training?",
+      "options": [
+        "Compute gradients of loss with respect to parameters",
+        "Create labels manually",
+        "Retrieve documents",
+        "Change image format"
+      ],
+      "answer": 0,
+      "explanation": "Backpropagation provides gradients for optimization.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q15",
+      "lecture": 7
+    },
+    {
+      "q": "Which architecture is designed to remember sequential dependencies using recurrent connections?",
+      "options": [
+        "RNN",
+        "SVM",
+        "Histogram equalization",
+        "K-means only"
+      ],
+      "answer": 0,
+      "explanation": "RNNs process sequences recurrently.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q16",
+      "lecture": 7
+    },
+    {
+      "q": "A CNN is especially suited to images because it exploits:",
+      "options": [
+        "Local spatial structure and shared filters",
+        "Only text order",
+        "Database keys",
+        "No parameters"
+      ],
+      "answer": 0,
+      "explanation": "CNNs exploit locality and weight sharing.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q17",
+      "lecture": 7
+    },
+    {
+      "q": "Case: You need realistic synthetic faces rather than next-word completion. Which family fits better?",
+      "options": [
+        "GAN",
+        "Text-only autoregressive LLM",
+        "Information Retrieval",
+        "Sobel"
+      ],
+      "answer": 0,
+      "explanation": "GANs are designed for generative data synthesis such as images.",
+      "type": "Case Study",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q18",
+      "lecture": 7
+    },
+    {
+      "q": "What happens in alternating GAN training?",
+      "options": [
+        "Update discriminator and generator in separate steps",
+        "Train neither network",
+        "Only resize data",
+        "Only change batch labels"
+      ],
+      "answer": 0,
+      "explanation": "Training alternates optimization of the two players.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q19",
+      "lecture": 7
+    },
+    {
+      "q": "True or False: The generator directly sees the real/fake ground-truth label as its output target in the same way as a standard classifier.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The generator learns through the discriminator's feedback.",
+      "type": "True / False",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q20",
+      "lecture": 7
+    },
+    {
+      "q": "What does the latent space represent?",
+      "options": [
+        "A compact space of hidden factors used to generate samples",
+        "A list of filenames",
+        "A context window",
+        "A histogram only"
+      ],
+      "answer": 0,
+      "explanation": "Latent variables encode generative factors.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q21",
+      "lecture": 7
+    },
+    {
+      "q": "Which failure means the discriminator easily detects all generated samples?",
+      "options": [
+        "Generator quality is poor / adversarial balance is weak",
+        "Perfect generation",
+        "RAG success",
+        "Token overflow"
+      ],
+      "answer": 0,
+      "explanation": "Easy detection indicates unrealistic fake samples.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q22",
+      "lecture": 7
+    },
+    {
+      "q": "Why freeze the generator when training the discriminator?",
+      "options": [
+        "To update only discriminator parameters for that step",
+        "To remove noise",
+        "To increase token count",
+        "To perform pooling"
+      ],
+      "answer": 0,
+      "explanation": "Alternating training isolates the intended parameter update.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q23",
+      "lecture": 7
+    },
+    {
+      "q": "Case: Generated images improve over epochs while discriminator accuracy stays around a competitive balance. This can indicate:",
+      "options": [
+        "The adversarial game is learning",
+        "The model has no gradients",
+        "Only overfitting is possible",
+        "RAG is running"
+      ],
+      "answer": 0,
+      "explanation": "Balanced competition can accompany improving generation.",
+      "type": "Case Study",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q24",
+      "lecture": 7
+    },
+    {
+      "q": "Which statement about GAN loss is most accurate?",
+      "options": [
+        "Generator and discriminator have related but different objectives",
+        "There is only one fixed label for all data",
+        "Loss is unrelated to training",
+        "GANs cannot use BCE"
+      ],
+      "answer": 0,
+      "explanation": "Each player optimizes its own adversarial objective.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q25",
+      "lecture": 7
+    },
+    {
+      "q": "True or False: Transposed convolution can learn upsampling weights.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It is a learnable upsampling operation.",
+      "type": "True / False",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q26",
+      "lecture": 7
+    },
+    {
+      "q": "Case: A generator maps 100-dimensional noise into an image. The 100-D input is usually called:",
+      "options": [
+        "Latent vector",
+        "Context window",
+        "Class histogram",
+        "Edge map"
+      ],
+      "answer": 0,
+      "explanation": "The random input is a latent/noise vector.",
+      "type": "Case Study",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q27",
+      "lecture": 7
+    },
+    {
+      "q": "Which component in a basic GAN outputs a probability/score of realness?",
+      "options": [
+        "Discriminator",
+        "Generator",
+        "Pooling layer",
+        "Tokenizer"
+      ],
+      "answer": 0,
+      "explanation": "The discriminator evaluates authenticity.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q28",
+      "lecture": 7
+    },
+    {
+      "q": "What does 'real data distribution' mean in GAN training?",
+      "options": [
+        "The distribution represented by training examples",
+        "Only one image",
+        "Random noise distribution",
+        "Token vocabulary"
+      ],
+      "answer": 0,
+      "explanation": "The generator tries to approximate the training-data distribution.",
+      "type": "MCQ",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q29",
+      "lecture": 7
+    },
+    {
+      "q": "True or False: GANs and LLMs are both generative, but their training objectives and architectures can differ substantially.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Generative capability does not imply identical training.",
+      "type": "True / False",
+      "source": "Quiz-style base (generated from Lecture 7)",
+      "id": "L7Q30",
+      "lecture": 7
+    },
+    {
+      "q": "Case: The discriminator loss goes near zero immediately while generator loss stays very high. First diagnosis?",
+      "options": [
+        "Discriminator may be overpowering the generator",
+        "Everything is guaranteed optimal",
+        "The tokenizer failed",
+        "Image histogram is equalized"
+      ],
+      "answer": 0,
+      "explanation": "This pattern suggests imbalance.",
+      "type": "Case Study",
+      "source": "10 Extra Practice",
+      "id": "L7Q31",
+      "lecture": 7
+    },
+    {
+      "q": "Which practical technique may help stabilize GAN training?",
+      "options": [
+        "Careful learning-rate/architecture balance and normalized training practices",
+        "Remove the loss function",
+        "Never shuffle data",
+        "Use no optimizer"
+      ],
+      "answer": 0,
+      "explanation": "GANs are sensitive to optimization balance.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L7Q32",
+      "lecture": 7
+    },
+    {
+      "q": "What is the purpose of a sigmoid output in a simple discriminator?",
+      "options": [
+        "Map its score to a real/fake probability-like value",
+        "Upsample images",
+        "Create embeddings",
+        "Perform convolution stride"
+      ],
+      "answer": 0,
+      "explanation": "Sigmoid supports binary discrimination.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L7Q33",
+      "lecture": 7
+    },
+    {
+      "q": "True or False: If both networks are updated simultaneously with no control, it is always equivalent to standard alternating GAN training.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The course emphasizes controlled alternating updates.",
+      "type": "True / False",
+      "source": "10 Extra Practice",
+      "id": "L7Q34",
+      "lecture": 7
+    },
+    {
+      "q": "Which model component is discarded if you only need the trained generator for synthetic data creation?",
+      "options": [
+        "Discriminator can be omitted at inference",
+        "Generator",
+        "Latent vector",
+        "All layers"
+      ],
+      "answer": 0,
+      "explanation": "After training, generation can use the generator alone.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L7Q35",
+      "lecture": 7
+    },
+    {
+      "q": "Case: You want to compare LLMs and GANs. Which pairing is correct?",
+      "options": [
+        "LLM: next-token prediction; GAN: adversarial real-vs-fake game",
+        "LLM: Sobel; GAN: tokenization",
+        "LLM: pooling; GAN: RAG",
+        "Both: only SVM"
+      ],
+      "answer": 0,
+      "explanation": "This captures the core distinction.",
+      "type": "Case Study",
+      "source": "10 Extra Practice",
+      "id": "L7Q36",
+      "lecture": 7
+    },
+    {
+      "q": "What does an optimizer such as Adam use to update weights?",
+      "options": [
+        "Gradients derived from the loss",
+        "Image filenames",
+        "Labels without loss",
+        "Random HTML"
+      ],
+      "answer": 0,
+      "explanation": "Optimizers apply gradient-based updates.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L7Q37",
+      "lecture": 7
+    },
+    {
+      "q": "True or False: A generator can improve even though it never directly classifies real training images.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It learns from discriminator feedback.",
+      "type": "True / False",
+      "source": "10 Extra Practice",
+      "id": "L7Q38",
+      "lecture": 7
+    },
+    {
+      "q": "Case: You increase output image resolution in a generator. Which layer family is directly relevant?",
+      "options": [
+        "Transposed convolution / learned upsampling",
+        "Token embedding",
+        "Information retrieval",
+        "POS tagging"
+      ],
+      "answer": 0,
+      "explanation": "Generators use upsampling operations for spatial growth.",
+      "type": "Case Study",
+      "source": "10 Extra Practice",
+      "id": "L7Q39",
+      "lecture": 7
+    },
+    {
+      "q": "The final objective of successful GAN training is best summarized as:",
+      "options": [
+        "Generated samples become difficult to distinguish from real data",
+        "Discriminator always outputs fake",
+        "Generator memorizes one sample",
+        "No loss changes"
+      ],
+      "answer": 0,
+      "explanation": "The generator aims to approximate the real distribution.",
+      "type": "MCQ",
+      "source": "10 Extra Practice",
+      "id": "L7Q40",
+      "lecture": 7
+    }
+  ]
+}
